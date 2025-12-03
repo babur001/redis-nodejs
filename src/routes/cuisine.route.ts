@@ -2,6 +2,8 @@ import { Router } from "express";
 
 const Route = Router();
 
-Route.get("/list");
-Route.get("/create");
+Route.post("/create", async (_req, res) => {
+  //
+});
+
 export { Route as cuisine_route };
